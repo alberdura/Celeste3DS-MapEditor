@@ -1,0 +1,18 @@
+{
+  "name": "Celeste 3DS Map Editor",
+  "short_name": "Celeste3DS Editor",
+  "description": "100% client-side custom level editor for Celeste 3DS. Requires your own legal Celeste Content folder.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#252b34",
+  "background_color": "#1b1f26",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
